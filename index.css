@@ -1,0 +1,54 @@
+body{
+    text-align: center;
+    background-image: url("https://img.freepik.com/premium-photo/pink-mandala-background-design_960396-614549.jpg?semt=ais_hybrid&w=740&q=80");
+   background-size:cover;
+   font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+   color:rgb(245, 6, 94);
+   font-weight: bolder;
+}
+
+.container{
+      background-color: rgb(134, 154, 173);
+      width: 20%;
+      margin:auto;
+      margin-top: 150px;
+      border: 3px solid rgb(234, 13, 146);
+      border-radius: 10px;
+
+}
+
+h1{
+    margin-top: 60px;
+    margin-bottom: 10px;
+}
+
+h2{
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: rgb(3, 10, 154);
+}
+
+button{
+    font-size: large;
+      font-weight: bold;
+    border-radius: 20px;
+    border-width: 3px;
+    border-color: rgb(225, 9, 106);
+    padding-inline: 10px;
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+#increase{
+    background-color: rgba(248, 180, 217, 0.934);
+}
+
+#save{
+    background-color: rgba(248, 180, 217, 0.934);
+}
+
+#save-el{
+    color:rgb(225, 9, 106);
+    font-size: larger;
+}
